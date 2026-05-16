@@ -61,8 +61,3 @@ npm.cmd run dev
 ## Cont admin
 
 In Supabase, seteaza manual `profiles.role = 'admin'` pentru utilizatorul care trebuie sa aiba acces la `/admin`.
-
-## Predare si hosting
-
-Proiectul este configurat pentru GitHub Pages prin GitHub Actions. Conditiile de publicare, deployment si checklist-ul de predare sunt documentate in `docs/deployment.md`.
-Structura recomandata pentru PowerPoint este in `docs/presentation.md`.

@@ -6,5 +6,6 @@ coverage
 .env
 .env*.local
 *.tsbuildinfo
+.pptx_deps
 .DS_Store
 Thumbs.db
