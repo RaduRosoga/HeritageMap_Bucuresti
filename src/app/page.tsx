@@ -24,9 +24,7 @@ export default function HomePage() {
               <HeartHandshake size={18} /> Donatii
             </Link>
           </div>
-          <div className="notice warning">
-            Istoria nu se afla doar in muzee, ci pe strazile pe care calci in fiecare zi. Pune-o pe harta!
-          </div>
+          <div className="notice warning">MVP redus: nu include forum, chat, petitii sau autentificare Facebook.</div>
         </div>
         <HeritageMap />
       </div>
@@ -64,7 +62,7 @@ export default function HomePage() {
             <div className="card-body">
               <HeartHandshake size={28} />
               <h3>Donatii</h3>
-              <p>Vizitatorii pot sustine proiecte de conservare si promovare a patrimoniului.</p>
+              <p>Vizitatorii pot inregistra intentii de sprijin fara procesare financiara reala.</p>
             </div>
           </div>
         </div>
